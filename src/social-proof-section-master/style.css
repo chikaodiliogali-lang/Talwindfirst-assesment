@@ -1,0 +1,66 @@
+body{
+    font-family: 'Poppins', sans-serif;
+}
+
+.Container {
+    margin:0 auto;
+    width: 80%;
+}
+
+.top {
+    display: flex;
+}
+
+.product,
+{  
+    width: 40%;
+}
+
+.reviews-container{
+    width: 60%;
+}
+.review{
+    background-color:hsl(300, 24%, 96%) ;
+    padding: 10px;
+    border:2px solid hsl(300, 24%, 96%);
+    border-radius: 10px;
+}
+.RATINGS-2{
+    margin-left: 20px;
+}
+.RATINGS-3{
+    margin-left: 50px;
+}
+.bottom {
+    display: flex; 
+    gap:20px ;
+}
+.credentail{
+    display: flex;
+    gap: 200px;
+    align-items: center;
+}
+
+.avater{
+    width: 60px;
+    height: 60px;
+    border-radius: 100%;
+}
+.BUYER{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.card{
+    background-color:hsl(303, 10%, 53%) ;
+    border-radius: 10px;
+    padding: 20px 10px ;
+    height: 12rem;
+
+}
+.card-2{
+    margin-top: 20px ;
+}
+.card-3{
+    margin-top: 48px ;
+}
